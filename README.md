@@ -5,7 +5,7 @@ a React frontend and a Laravel REST API backend.
 
 ## Architecture
 
-![Portfolio architecture](docs/diagrams/portfolio_architecture.png)
+<p align="center"><img src="docs/diagrams/portfolio_architecture.png" alt="Portfolio architecture" width="650"></p>
 
 ## Repository layout
 
